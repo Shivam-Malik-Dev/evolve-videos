@@ -7,4 +7,16 @@ Rules here override STYLE.md / YOUTUBE.md defaults. Keep each rule short with th
 - 2026-11-27: Owner approved Barbarik reel style (Instagram) and Harshad Mehta documentary style (YouTube).
 
 ## Data-driven rules
-(none yet — first review on 2026-12-06 once there is a week of data)
+_Review 2026-11-29 (only ~2.5 days of data, 4 reels + 3 YT posts — treat as provisional; re-check 2026-12-06)._
+1. **Hook problem, not length problem:** every reel loses viewers at ~16 s no matter its length (avg watch 16.0 s Barbarik 67 s, 15.6 s Urmila 72 s, 16.1 s Chalisa-1 93 s, 15.5 s Chalisa-2 98 s → only 17–24% retention). Give the twist/payoff tease in the first 3 s and put a re-hook ("लेकिन असली बात…") at 12–15 s. Story reels: target 45–60 s, not 70 s+.
+2. **Emotional Ramayan/Mahabharat sacrifice stories = reach:** Urmila 341 views / 310 reach, Barbarik 201 / 170 vs Chalisa-1 152 / 123. Keep the evening story reel on "untold sacrifice/hero" angles.
+3. **Chalisa = loyalty, not reach:** Chalisa-1 has the best eng. rate (13.8% vs 4.8–7.1%) and most saves (3 of 5 total). Keep the 07:00 series for loyal followers; do not judge it on views.
+4. **Caption-only CTAs don't work:** 0 comments on all 9 posts (IG + YT) despite caption asks. Add a SPOKEN one-word CTA inside the video at ~20–25 s (e.g. "कमेंट में सिर्फ़ 'जय श्री राम' लिखो") and pin it as first comment.
+5. **0 follows from 727 IG views / 632 reach this week:** end every reel with a spoken series hook ("कल की कहानी इससे भी बड़ी है — फॉलो कर लो") so viewers have a reason to follow.
+6. **Posting time:** 19:00 IST story reel (Urmila 341) out-performed the 14:47 one-off (Barbarik 201). Keep 19:00 for story reels. Not enough data to judge 07:00 Chalisa or YT 18:00/18:30 slots — no time change recommended yet.
+- YouTube: too little data (Harshad long 17 views, teaser Short 23, Roopkund Short metrics not yet synced; YouTube Analytics returned no rows yet). No YT rule this week.
+
+## Weekly log (for week-over-week comparison)
+| Week ending | IG reels | IG views | IG reach | IG likes | shares | saves | follows | YT posts | YT views (Buffer) | YT subs gained |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 (launch, 27–29 Nov) | 4 | 725 | 632 | 36 | 4 | 5 | 0 | 3 sent | 40 | n/a (Analytics empty) |
