@@ -1,0 +1,94 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "doc_bg.mp3",
+ "music_volume": 0.8,
+ "seed": 6,
+ "avoid_tags": [
+  "cartoon",
+  "halloween",
+  "anime",
+  "zombie",
+  "blood",
+  "beach",
+  "synthwave",
+  "retro",
+  "neon",
+  "robot",
+  "artificial intelligence",
+  "android",
+  "cyborg",
+  "christmas",
+  "garden",
+  "wedding",
+  "flowers",
+  "europe",
+  "england",
+  "cross",
+  "jesus",
+  "church",
+  "religion",
+  "christian"
+ ],
+ "hook_text": "भारत के बीच से गुज़रती\n*काँटों की दीवार*",
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "क्या तुम जानते हो? अंग्रेज़ों ने भारत के बीचों-बीच, काँटों की एक दीवार खड़ी की थी!",
+   "broll": [
+    "id:2775502",
+    "branches thorns dew"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "इसे कहते थे, इनलैंड कस्टम्स लाइन। पंजाब से लेकर, मध्य भारत तक। करीब चार हज़ार किलोमीटर लंबी चौकी-लाइन। और इसका बड़ा हिस्सा था, बबूल और नागफनी की घनी, आठ फ़ीट ऊँची बाड़।",
+   "broll": [
+    "wheat punjab field",
+    "id:1215778",
+    "india village road",
+    "id:2735272"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "अठारह सौ बहत्तर में, इस लाइन पर चौदह हज़ार से ज़्यादा लोग, दिन-रात पहरा देते थे।",
+   "viz": {
+    "type": "bigtext",
+    "text": "4,000 किमी\n14,000+ पहरेदार",
+    "sub": "1872 — इनलैंड कस्टम्स लाइन"
+   }
+  },
+  {
+   "mood": "shock",
+   "say": "और पहरा किस चीज़ का? सोने का नहीं... नमक का!",
+   "broll": [
+    "img:salt",
+    "salt"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "नमक पर इतना भारी टैक्स था, कि एक मज़दूर परिवार की, करीब दो महीने की कमाई, सिर्फ़ नमक में चली जाती थी।",
+   "broll": [
+    "rural india farmer",
+    "india farmer"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "अठारह सौ उनासी में, ये लाइन बंद हुई। और आज? इटावा के पास, बस मिट्टी का एक छोटा सा टीला बचा है।",
+   "broll": [
+    "id:7529634",
+    "id:2775502"
+   ]
+  },
+  {
+   "mood": "cta",
+   "say": "तुम्हें ये कहानी पहले पता थी? कमेंट में बताओ। और ऐसी ही कहानियों के लिए, सब्सक्राइब करो!",
+   "broll": [
+    "india sunset field"
+   ]
+  }
+ ]
+}
