@@ -35,7 +35,7 @@ Use the printed cover_offset_ms as Buffer thumbnailOffset.
 nohup python3 tools/make_reel.py specs/<file>.json /tmp/out.mp4 > /tmp/render.log 2>&1 &   # ~12 min with Parler; poll
 ```
 Extract ~10 frames (ffmpeg -ss ... -frames:v 1), hstack them, and LOOK at the grid with the Read tool.
-Fix bad visuals (change queries/seed) and re-render. Check duration is 50–75 s.
+Fix bad visuals (change queries/seed) and re-render — BEFORE re-rendering run `rm -rf /tmp/out_work` (make_reel caches downloaded b-roll as src_<block>_<k> there, so changed broll/viz would otherwise silently reuse the old images). Check duration is 50–75 s.
 
 ## 5. Publish
 ```bash
