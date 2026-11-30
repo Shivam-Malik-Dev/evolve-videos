@@ -12,6 +12,12 @@ Approved references: specs/youtube/harshad_mehta.json (long) → https://www.you
 - 2026-11-28 (Sat): owner skipped the long video to save plan usage → make ONE standalone Short at 18:30 instead. Long videos start Wed 2026-12-02.
 
 - **2026-12-02 (Wed) LONG VIDEO TOPIC IS FIXED by the owner: "Delimitation Bill 2026"** — India's hottest current debate.
+  **LATEST-UPDATE RULE (owner, Nov 30):** the owner says the bill was brought to Parliament again on 30 Nov 2026 and debate continues
+  1 Dec. On the run day, search the news (several searches, extended mode, multiple outlets incl. PRS/Sansad/PIB) for EVERY development
+  up to the morning of 2 Dec: reintroduction (verify the date), which bills, debates, votes, whether it PASSED either House or not,
+  numbers of votes, party/state reactions. Give this "abhi kya chal raha hai" part a full chapter (≈2–3 min) right after the hook,
+  stating the status as of the time of writing ("2 दिसंबर सुबह तक ...") — never guess an outcome; if unclear, say vote pending.
+  Also put the current status in the title/thumbnail/teaser if it is big news (e.g. passed / failed / re-introduced).
   Explain everything clearly and NEUTRALLY (political topic: give each side's strongest case in their own terms, no verdict):
   what delimitation is; history (seats by 1951/61/71 census; 1976 freeze till 2001; 2001 extension till "first census after 2026");
   what the April 2026 bills propose (Constitution 131st Amendment Bill, Delimitation Bill, UT Laws Bill — Lok Sabha expansion, census
