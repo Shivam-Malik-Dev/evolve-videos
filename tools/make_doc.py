@@ -123,10 +123,8 @@ def main(spec_path, out):
         qs = b.get("broll", ["city night"])
         for k in range(n):
             q = qs[k % len(qs)]
-            ext = ".jpg" if q.startswith("img:") else ".mp4"
             for attempt in range(4):
-                url = R.pixabay(q, used) or R.pixabay("india city", used)
-                src = R.fetch(url, os.path.join(work, f"src_{si}_{k}_{attempt}{ext}"))
+                src = R.resolve_visual(q, used, os.path.join(work, f"src_{si}_{k}_{attempt}"), 1365, 768, seed=11 + si * 7 + k + attempt)
                 if looks_ok(src):
                     break
             p = os.path.join(work, f"seg_{si}_{k}.mp4"); seg(src, length / n, p); segs.append(p)
@@ -197,6 +195,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
          f"[m][va]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=300[md];[vb][md]amix=inputs=2:duration=longest:normalize=0[a]",
          "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
          "-maxrate", "1400k", "-bufsize", "2800k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out)
+    if R.CREDITS:
+        open(os.path.splitext(out)[0] + "_credits.txt", "w").write("\n".join(R.CREDITS))
     # chapters list for YouTube description
     chap_txt = "\n".join(f"{int(s//60)}:{int(s%60):02d} {ti.replace(chr(10),' ')}" for s, ti in chapters)
     if chapters and chapters[0][0] > 0:

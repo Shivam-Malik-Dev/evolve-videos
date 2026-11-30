@@ -176,6 +176,80 @@ def pixabay(query, used):
     return v["url"]
 
 
+AI_STYLE = ("cinematic documentary still, dramatic natural lighting, highly detailed, realistic, "
+            "rich colors, no text, no letters, no watermark")
+CREDITS = []   # attributions for Wikimedia files (add to the video description)
+
+
+def ai_image(prompt, out, w, h, seed=7):
+    """FLUX image via Pollinations (free). Uses POLLINATIONS_KEY with gen.pollinations.ai if set, else the keyless endpoint."""
+    import time
+    full = f"{prompt}, {AI_STYLE}"
+    key = os.environ.get("POLLINATIONS_KEY")
+    if key:
+        url = (f"https://gen.pollinations.ai/image/{urllib.parse.quote(full)}?"
+               + urllib.parse.urlencode({"width": w, "height": h, "model": "flux", "seed": seed, "nologo": "true", "key": key}))
+    else:
+        url = (f"https://image.pollinations.ai/prompt/{urllib.parse.quote(full)}?"
+               + urllib.parse.urlencode({"width": w, "height": h, "model": "flux", "seed": seed, "nologo": "true"}))
+    for attempt in range(6):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (EvolveUnfiltered bot)"})
+            data = urllib.request.urlopen(req, context=SSL, timeout=180).read()
+            if len(data) > 20000:
+                open(out, "wb").write(data)
+                return out
+        except Exception:
+            pass
+        time.sleep(16 + 10 * attempt)   # keyless tier allows ~1 request / 15 s
+    return None
+
+
+def wiki_image(query, out, used):
+    """Freely-licensed photo/map from Wikimedia Commons; records attribution in CREDITS."""
+    api = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
+        "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920})
+    req = urllib.request.Request(api, headers={"User-Agent": "EvolveUnfiltered/1.0 (video research; contact via GitHub Shivam-Malik-Dev)"})
+    pages = json.load(urllib.request.urlopen(req, context=SSL, timeout=30)).get("query", {}).get("pages", {})
+    ok_lic = ("cc0", "public domain", "pd", "cc by", "cc-by")
+    for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
+        ii = (pg.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        lic = (meta.get("LicenseShortName", {}).get("value") or "").lower()
+        if pg["title"] in used or ii.get("width", 0) < 800 or not any(l in lic for l in ok_lic) or "nc" in lic or "nd" in lic:
+            continue
+        used.add(pg["title"])
+        req = urllib.request.Request(ii.get("thumburl") or ii["url"], headers={"User-Agent": "EvolveUnfiltered/1.0"})
+        open(out, "wb").write(urllib.request.urlopen(req, context=SSL, timeout=60).read())
+        artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "unknown")).strip()
+        CREDITS.append(f"{pg['title'].replace('File:', '')} — {artist} — {meta.get('LicenseShortName', {}).get('value', '')} (Wikimedia Commons)")
+        return out
+    return None
+
+
+def resolve_visual(q, used, out_base, w, h, seed=7):
+    """Returns a local media path for one broll entry:
+       ai:<english prompt>  → AI image generated for exactly this line (most relevant)
+       wiki:<search>        → real, freely-licensed photo / map / document from Wikimedia Commons
+       id:<pixabay id>      → specific Pixabay image;  img:<query> → Pixabay image;  <query> → Pixabay video"""
+    if q.startswith("ai:"):
+        p = ai_image(q[3:], out_base + ".jpg", w, h, seed)
+        if p: return p
+        q = q[3:]  # fall back to stock search with the same words
+    if q.startswith("wiki:"):
+        try:
+            p = wiki_image(q[5:], out_base + ".jpg", used)
+            if p: return p
+        except Exception:
+            pass
+        q = "img:" + q[5:]
+    if q.startswith("id:"):
+        return fetch(pix_id(q[3:]), out_base + ".jpg")
+    url = pixabay(q, used) or pixabay("india city", used)
+    return fetch(url, out_base + (".jpg" if q.startswith("img:") else ".mp4"))
+
+
 def pix_id(pid):
     url = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": os.environ["PIXABAY_KEY"], "id": pid})
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (EvolveUnfiltered bot)"})
@@ -371,12 +445,7 @@ def main(spec_path, out):
         queries = ln.get("broll", ["dark night"])
         for k in range(n):
             q = queries[k % len(queries)]
-            if q.startswith("id:"):
-                url = pix_id(q[3:])
-            else:
-                url = pixabay(q, used) or pixabay("dark moody", used)
-            ext = ".jpg" if q.startswith(("img:", "id:")) else ".mp4"
-            src = fetch(url, os.path.join(work, f"src_{i}_{k}{ext}"))
+            src = resolve_visual(q, used, os.path.join(work, f"src_{i}_{k}"), 768, 1365, seed=7 + i * 10 + k)
             seg = os.path.join(work, f"seg_{i}_{k}.mp4")
             make_segment(src, length / n, seg)
             segs.append(seg)
@@ -429,6 +498,8 @@ def main(spec_path, out):
        "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
+    if CREDITS:
+        open(os.path.splitext(out)[0] + "_credits.txt", "w").write("\n".join(CREDITS))
     cover_ms = None
     if spec.get("cover"):
         cover_ms = add_cover(spec["cover"], out, work, total)
@@ -440,8 +511,9 @@ def add_cover(c, out, work, total):
     Use the returned offset as Buffer thumbnailOffset so Instagram shows it as the reel cover."""
     import cover as CV
     src = c["bg"]
-    url = pix_id(src[3:]) if src.startswith("id:") else pixabay(src if src.startswith("img:") else "img:" + src, set())
-    bg = fetch(url, os.path.join(work, "cover_bg.img"))
+    if not src.startswith(("ai:", "wiki:", "id:", "img:")):
+        src = "img:" + src
+    bg = resolve_visual(src, set(), os.path.join(work, "cover_bg"), 768, 1365, seed=3)
     png = os.path.splitext(out)[0] + "_cover.png"
     if c.get("kind", "story") == "series":
         CV.series(bg, png, c["title"], c["day"], c.get("sub", ""))
@@ -452,11 +524,13 @@ def add_cover(c, out, work, total):
        "-t", "0.6", "-r", str(FPS), "-vf", f"scale={W}:{H},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
        "-c:a", "aac", "-b:a", "192k", clip)
     tmp = out + ".tmp.mp4"
-    sh("ffmpeg", "-y", "-v", "error", "-i", out, "-i", clip, "-filter_complex", "[0:v]setsar=1[v0];[1:v]setsar=1[v1];[v0][0:a][v1][1:a]concat=n=2:v=1:a=1[v][a]",
+    first = c.get("position") == "start"
+    order = "[1:v][1:a][0:v][0:a]" if first else "[0:v][0:a][1:v][1:a]"
+    sh("ffmpeg", "-y", "-v", "error", "-i", out, "-i", clip, "-filter_complex", f"{order}concat=n=2:v=1:a=1[v][a]",
        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp)
     os.replace(tmp, out)
-    return int((dur(out) - 0.3) * 1000)
+    return 300 if first else int((dur(out) - 0.3) * 1000)
 
 
 if __name__ == "__main__":

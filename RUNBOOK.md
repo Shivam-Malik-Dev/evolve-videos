@@ -17,6 +17,9 @@ If edge-tts or Pixabay give SSL errors, the proxy CA is at ~/.ccr/ca-bundle.crt 
 ## 1b. Voice
 Follow VOICE.md (Parler, speaker Aman). Evening story reels use music devotional_bg.mp3, bells false.
 
+## 1c. Visuals
+Follow VISUALS.md (visuals must match each line: ai:/wiki:/graphics; Pixabay only for atmosphere). Cover bg should be an ai: prompt.
+
 ## 2. Pick topic
 Read STYLE.md, CONTENT_PLAN.md, topics_done.md and LEARNINGS.md (weekly data-driven rules; they override defaults). Choose the next phase-1 topic not already done
 (alternate Ramayan / Mahabharat vs. the last entry). Research it with web search before writing.

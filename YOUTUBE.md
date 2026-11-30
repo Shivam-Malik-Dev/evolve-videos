@@ -11,11 +11,25 @@ Approved references: specs/youtube/harshad_mehta.json (long) → https://www.you
 ## Exceptions
 - 2026-11-28 (Sat): owner skipped the long video to save plan usage → make ONE standalone Short at 18:30 instead. Long videos start Wed 2026-12-02.
 
+- **2026-12-02 (Wed) LONG VIDEO TOPIC IS FIXED by the owner: "Delimitation Bill 2026"** — India's hottest current debate.
+  Explain everything clearly and NEUTRALLY (political topic: give each side's strongest case in their own terms, no verdict):
+  what delimitation is; history (seats by 1951/61/71 census; 1976 freeze till 2001; 2001 extension till "first census after 2026");
+  what the April 2026 bills propose (Constitution 131st Amendment Bill, Delimitation Bill, UT Laws Bill — Lok Sabha expansion, census
+  basis, Delimitation Commission, link with the women's reservation law); what happened in Parliament (the 131st Amendment Bill did
+  not pass in Lok Sabha and the Delimitation Bill was shelved — verify), and the latest Nov 2026 news (special/winter session talk,
+  North–South debate); the government's case (no state loses seats, all gain in absolute terms) and the concerns of southern states
+  and opposition (shrinking share, "penalty for population control", federalism, funding). Use PRS Legislative Research
+  (prsindia.org) as the primary source for numbers; cross-check 2+ news outlets; put exact figures in india_map/chart graphics.
+  Run 2+ separate searches for each side. Title/description must be neutral; no politician photos.
+
 ## Niche & topics
 India AND world: untold / lesser-known true stories, mysteries, history, scams & business stories, science & "how it works",
 and explainers on what is trending right now (news everyone is searching). Educational, gripping, documentary style like the
 Harshad Mehta video. Pick what people are SEARCHING now: web/news search for India's trending topics today; optionally 1 vidIQ
 keyword/trending call (credits are limited — keep ≥ 25 for thumbnails). Never repeat yt_topics_done.md. Mix categories across the week.
+
+## Visuals
+Follow VISUALS.md strictly (matching ai:/wiki:/graphics visuals, attractive AI covers & thumbnails).
 
 ## Voice & music
 Follow VOICE.md: Parler, speaker Aman, music "doc_bg.mp3" (music_volume 0.8). Long-video rate setting is ignored by Parler;

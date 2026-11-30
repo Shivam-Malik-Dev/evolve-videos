@@ -260,7 +260,7 @@ _orig_render = render
 
 
 def render(spec, seconds, out):  # noqa: F811  (vertical specs use the night background)
-    if spec["type"] in ("verse", "meaning", "bigtext"):
+    if spec["type"] in ("verse", "meaning", "bigtext", "india_map"):
         base = night_bg()
         n = int(seconds * FPS) + 1
         enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -272,3 +272,70 @@ def render(spec, seconds, out):  # noqa: F811  (vertical specs use the night bac
         enc.stdin.close(); enc.wait()
         return
     _orig_render(spec, seconds, out)
+
+
+# ---------------- India state map (choropleth) ----------------
+_INDIA = None
+ALIASES = {"Arunachal Pradesh": "Arunanchal Pradesh", "Delhi": "NCT of Delhi", "Andaman and Nicobar": "Andaman & Nicobar Island",
+           "Jammu and Kashmir": "Jammu & Kashmir", "Ladakh": "Jammu & Kashmir", "Orissa": "Odisha"}
+
+
+def _india():
+    global _INDIA
+    if _INDIA is None:
+        import json as _j
+        _INDIA = _j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "india_states.json")))
+    return _INDIA
+
+
+def draw_india_map(spec, p, base):
+    """spec: {"type":"india_map","title":"...","values":{"Uttar Pradesh":80,...},"suffix":" सीटें",
+              "labels":["Uttar Pradesh","Tamil Nadu"], "colors":{"Kerala":"#ff5050"} (optional fixed colours)}"""
+    im = base.copy(); d = ImageDraw.Draw(im)
+    geo = _india()
+    vals = {ALIASES.get(k, k): v for k, v in spec.get("values", {}).items()}
+    fixed = {ALIASES.get(k, k): v for k, v in spec.get("colors", {}).items()}
+    lon0, lon1, lat0, lat1 = 68.0, 97.5, 6.5, 37.5
+    top = int(H * 0.16) if H > W else 150
+    avail_h = int(H * 0.56) if H > W else H - 320
+    sc = min((W * 0.9) / (lon1 - lon0), avail_h / (lat1 - lat0))
+    ox = (W - (lon1 - lon0) * sc) / 2
+    P = lambda x, y: (ox + (x - lon0) * sc, top + (lat1 - y) * sc)
+    vmax = max(vals.values()) if vals else 1
+    reveal = ease(p / 0.6)
+    names = sorted(geo.keys(), key=lambda n: -vals.get(n, 0))
+    for idx, nm in enumerate(names):
+        v = vals.get(nm)
+        shown = idx < reveal * len(names) + 1
+        if nm in fixed and shown:
+            col = tuple(int(fixed[nm][i:i + 2], 16) for i in (1, 3, 5))
+        elif v is not None and shown:
+            t = (v / vmax) ** 0.6
+            col = (int(70 + 185 * t), int(55 + 100 * t), int(40 - 10 * t))
+        else:
+            col = (45, 45, 60)
+        for ring in geo[nm]:
+            pts = [P(x, y) for x, y in ring]
+            if len(pts) > 2:
+                d.polygon(pts, fill=col, outline=(15, 15, 20))
+    if spec.get("title"):
+        ctext(d, (W / 2, top - 70 if H > W else 80), spec["title"], F(BOLD, 64 if H > W else 70), (255, 255, 255))
+    lf = F(BOLD, 40 if H > W else 34)
+    for nm in spec.get("labels", []):
+        key = ALIASES.get(nm, nm)
+        if key not in geo or p < 0.55:
+            continue
+        ring = max(geo[key], key=len)
+        cx = sum(x for x, _ in ring) / len(ring); cy = sum(y for _, y in ring) / len(ring)
+        x, y = P(cx, cy)
+        txt = f"{vals.get(key, '')}{spec.get('suffix', '')}" if key in vals else ""
+        label = spec.get("label_names", {}).get(nm, "") + (" " if spec.get("label_names", {}).get(nm) else "") + txt
+        tw = d.textlength(label, font=lf)
+        d.rounded_rectangle([x - tw / 2 - 14, y - 30, x + tw / 2 + 14, y + 30], radius=16, fill=(0, 0, 0))
+        d.text((x, y), label, font=lf, fill=(255, 220, 120), anchor="mm")
+    if spec.get("note") and p > 0.7:
+        ctext(d, (W / 2, top + avail_h + 70), spec["note"], F(BOLD, 54 if H > W else 48), SAFFRON)
+    return im
+
+
+DRAW["india_map"] = draw_india_map

@@ -27,6 +27,8 @@ Add to every spec: "cover": {"kind": "series", "bg": "id:8598225", "title": "ह
 Buffer free plan: firstComment is NOT available (400 "requires a paid plan") — omit it.
 make_reel.py appends the cover as the last 0.6 s and prints "cover_offset_ms" → use it as the Buffer thumbnailOffset.
 
+Story scenes (e.g. Hanuman leaping to Lanka, Ram–Sita, Sanjeevani mountain) should use ai: prompts per VISUALS.md; keep the series cover artwork fixed.
+
 ## Episode recipe (75–100 s)
 Spec must include: "engine": "parler", "speaker": "Aman", "music": "devotional_bg.mp3", "music_volume": 0.9, "bells": true (temple bells at start + before each verse card). Voice expression is automatic per sentence — write with ?, !, ... and short punchy lines where emotion should change.
 
