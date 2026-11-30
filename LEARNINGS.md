@@ -6,6 +6,9 @@ Rules here override STYLE.md / YOUTUBE.md defaults. Keep each rule short with th
 - 2026-11-27: YouTube voice too slow → long videos rate +10%, Shorts +20%. Instagram reel voice (+18%) is approved as is.
 - 2026-11-27: Owner approved Barbarik reel style (Instagram) and Harshad Mehta documentary style (YouTube).
 
+- 2026-11-30 (run note): Buffer `firstComment` needs a paid plan (400 error) — pin the CTA comment manually; keep it spoken in the video.
+- 2026-11-30 (run note): make_reel cover concat failed on SAR mismatch; fixed with setsar=1 before concat.
+
 ## Data-driven rules
 _Review 2026-11-29 (only ~2.5 days of data, 4 reels + 3 YT posts — treat as provisional; re-check 2026-12-06)._
 1. **Hook problem, not length problem:** every reel loses viewers at ~16 s no matter its length (avg watch 16.0 s Barbarik 67 s, 15.6 s Urmila 72 s, 16.1 s Chalisa-1 93 s, 15.5 s Chalisa-2 98 s → only 17–24% retention). Give the twist/payoff tease in the first 3 s and put a re-hook ("लेकिन असली बात…") at 12–15 s. Story reels: target 45–60 s, not 70 s+.

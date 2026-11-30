@@ -452,7 +452,7 @@ def add_cover(c, out, work, total):
        "-t", "0.6", "-r", str(FPS), "-vf", f"scale={W}:{H},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
        "-c:a", "aac", "-b:a", "192k", clip)
     tmp = out + ".tmp.mp4"
-    sh("ffmpeg", "-y", "-v", "error", "-i", out, "-i", clip, "-filter_complex", "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]",
+    sh("ffmpeg", "-y", "-v", "error", "-i", out, "-i", clip, "-filter_complex", "[0:v]setsar=1[v0];[1:v]setsar=1[v1];[v0][0:a][v1][1:a]concat=n=2:v=1:a=1[v][a]",
        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp)
     os.replace(tmp, out)
