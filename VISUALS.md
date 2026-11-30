@@ -28,3 +28,9 @@ AI images take ~15 s each on the free keyless endpoint (if POLLINATIONS_KEY is s
 - YouTube Shorts: add "cover": {"kind":"story","position":"start","bg":"ai:<prompt>","line1":"<≤12 chars>","line2":"...","tag":"..."} →
   the cover is the FIRST 0.6 s, which YouTube uses as the Short's thumbnail in most places.
 - Instagram reels: "cover" with position "end" (default) + thumbnailOffset = cover_offset_ms (already in RUNBOOK/CHALISA).
+
+## Thumbnail command (tested Nov 30)
+python3 tools/thumbnail.py "ai: <vivid english scene, one clear subject, strong colours>" /tmp/<slug>-thumb.png "LINE1 (2–4 words, question/shock)" "LINE2 (2–4 words)" "TAG" [none|up|down]
+- Text sits on the left 60% (auto-fit), image stays vivid on the right, yellow frame. Look at the _1280.png before publishing.
+- Keyless Pollinations: ~1 image / 15 s; logo is auto-cropped. Wikimedia Commons often rate-limits (429) the shared IP — wiki: then
+  falls back to an AI image of the same subject automatically, so prefer ai: for anything that is not a real document/map.

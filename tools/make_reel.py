@@ -186,6 +186,7 @@ def ai_image(prompt, out, w, h, seed=7):
     import time
     full = f"{prompt}, {AI_STYLE}"
     key = os.environ.get("POLLINATIONS_KEY")
+    want_h, h = h, int(h * 1.08)   # keyless images carry a small logo bottom-right: render taller, crop it off
     if key:
         url = (f"https://gen.pollinations.ai/image/{urllib.parse.quote(full)}?"
                + urllib.parse.urlencode({"width": w, "height": h, "model": "flux", "seed": seed, "nologo": "true", "key": key}))
@@ -198,6 +199,9 @@ def ai_image(prompt, out, w, h, seed=7):
             data = urllib.request.urlopen(req, context=SSL, timeout=180).read()
             if len(data) > 20000:
                 open(out, "wb").write(data)
+                from PIL import Image
+                im = Image.open(out).convert("RGB")
+                im.crop((0, 0, im.width, int(im.height * want_h / h))).save(out, quality=92)
                 return out
         except Exception:
             pass
@@ -243,6 +247,9 @@ def resolve_visual(q, used, out_base, w, h, seed=7):
             if p: return p
         except Exception:
             pass
+        # Commons often rate-limits shared IPs: fall back to an AI image of the same subject
+        p = ai_image(q[5:] + ", realistic documentary photo", out_base + ".jpg", w, h, seed)
+        if p: return p
         q = "img:" + q[5:]
     if q.startswith("id:"):
         return fetch(pix_id(q[3:]), out_base + ".jpg")
