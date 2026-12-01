@@ -1,0 +1,102 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "doc_bg.mp3",
+ "music_volume": 0.8,
+ "seed": 12,
+ "avoid_tags": [
+  "cartoon",
+  "halloween",
+  "anime",
+  "zombie",
+  "blood",
+  "beach",
+  "synthwave",
+  "retro",
+  "neon",
+  "robot",
+  "christmas",
+  "wedding",
+  "woman",
+  "girl",
+  "man",
+  "face",
+  "portrait",
+  "model",
+  "selfie",
+  "smartphone",
+  "phone",
+  "europe",
+  "church"
+ ],
+ "hook_text": "भोपाल 1984\n*ज़हरीली रात*",
+ "cover": {
+  "kind": "story",
+  "position": "start",
+  "bg": "ai:old chemical factory at night with thick eerie greenish-white toxic fog pouring over a sleeping old Indian city, tall chimney and storage tanks, dramatic moonlight, cinematic wide shot, no people",
+  "line1": "भोपाल 1984",
+  "line2": "वो ज़हरीली रात",
+  "tag": "सच्ची कहानी"
+ },
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "एक रात, पूरा शहर सोते-सोते ज़हर में डूब गया। और जो सिस्टम इसे रोक सकता था... वो बंद पड़ा था!",
+   "broll": [
+    "ai:old chemical factory at night in India, white toxic gas cloud leaking from a steel storage tank, eerie floodlights, cinematic, no people",
+    "ai:sleeping old Indian city at midnight covered by low white poisonous fog, rooftops and street lamps, 1980s, cinematic wide shot"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "दो और तीन दिसंबर, उन्नीस सौ चौरासी। भोपाल के एक कारख़ाने से, क़रीब चालीस टन ज़हरीली गैस लीक हुई।",
+   "viz": {
+    "type": "bigtext",
+    "text": "~40 टन\nज़हरीली गैस",
+    "sub": "मिथाइल आइसोसाइनेट • 2–3 दिसंबर 1984"
+   }
+  },
+  {
+   "mood": "tense",
+   "say": "ठंडी हवा में गैस, गलियों में फैलती गई। लोग जागे... तो साँस घुट रही थी!",
+   "broll": [
+    "ai:narrow lane of old Bhopal at night filled with thick white fog, dark silhouettes of people running away in distance, no faces, cinematic, 1980s India",
+    "ai:empty old Indian railway station platform at night engulfed in white fog, lamps glowing, eerie, cinematic"
+   ]
+  },
+  {
+   "mood": "shock",
+   "say": "लेकिन असली बात... जाँच रिपोर्टों के मुताबिक़, उस रात कई सुरक्षा सिस्टम, बंद या ख़राब थे!",
+   "viz": {
+    "type": "bigtext",
+    "text": "सुरक्षा सिस्टम\nबंद",
+    "sub": "कूलिंग • स्क्रबर • फ्लेयर टावर"
+   }
+  },
+  {
+   "mood": "sad",
+   "say": "मध्य प्रदेश सरकार के मुताबिक़, तीन हज़ार सात सौ सत्तासी मौतें हुईं। और पाँच लाख से ज़्यादा लोग, घायल हुए।",
+   "viz": {
+    "type": "bigtext",
+    "text": "3,787 मौतें\n5.58 लाख घायल",
+    "sub": "सरकारी आँकड़े • 2006 हलफ़नामा"
+   }
+  },
+  {
+   "mood": "tense",
+   "say": "यूनियन कार्बाइड के चेयरमैन, वॉरेन एंडरसन, गिरफ़्तार हुए... ज़मानत मिली, और वो भारत छोड़ गए। कभी नहीं लौटे।",
+   "broll": [
+    "ai:old government case files tied with red string stacked on a wooden desk in a dim Indian courtroom, dust in light beam, cinematic",
+    "ai:empty Indian court corridor at night with a single lamp, old wooden benches, moody cinematic, no people"
+   ]
+  },
+  {
+   "mood": "cta",
+   "say": "कल, इस रात को बयालीस साल हो जाएँगे। कमेंट में लिखो, हम नहीं भूले। और ऐसी सच्ची कहानियों के लिए, सब्सक्राइब करो!",
+   "broll": [
+    "ai:hundreds of small clay oil lamps and candles glowing at night in memory, Indian city in background, calm, respectful, cinematic",
+    "ai:close-up of candle flames and marigold flowers at a memorial at night in India, soft bokeh, respectful, no people"
+   ]
+  }
+ ]
+}
