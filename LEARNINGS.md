@@ -23,3 +23,4 @@ _Review 2026-11-29 (only ~2.5 days of data, 4 reels + 3 YT posts — treat as pr
 | Week ending | IG reels | IG views | IG reach | IG likes | shares | saves | follows | YT posts | YT views (Buffer) | YT subs gained |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-29 (launch, 27–29 Nov) | 4 | 725 | 632 | 36 | 4 | 5 | 0 | 3 sent | 40 | n/a (Analytics empty) |
+- 2026-12-01 (run note): setsar=1 fix for the cover concat was missing from make_reel.py — now actually committed. Keyless Pollinations sometimes fails for minutes (falls back to random Pixabay video, e.g. a city bus) and renders deities/brides poorly or too revealing; for Krishna/warriors prefer the curated Pixabay ids (8674031, 9252299, 9252303, 9252305), keep ai: for scenes/objects, and always check the grid.

@@ -1,0 +1,107 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "devotional_bg.mp3",
+ "bells": false,
+ "seed": 21,
+ "hook_text": "एक रात की *शादी*\nऔर सुबह बलिदान",
+ "cover": {
+  "kind": "story",
+  "bg": "ai:young ancient Indian warrior prince Iravan with long hair and golden crown, standing alone on Kurukshetra battlefield at blood red sunset, serpent emblem on shield, dramatic backlight, traditional Indian epic painting style, epic, vertical portrait",
+  "line1": "एक रात की शादी",
+  "line2": "और सुबह बलिदान",
+  "tag": "महाभारत की अनसुनी कहानी"
+ },
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "एक रात की शादी, और अगली सुबह मौत... महाभारत का ये योद्धा, अपनी मौत ख़ुद चुनकर गया। क्यों?",
+   "broll": [
+    "ai:ancient Indian wedding night by oil lamps, a young warrior prince in garlands sitting beside a veiled bride, marigold flowers, warm candle light, traditional Indian epic painting style",
+    "id:9252305"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "उसका नाम था, इरावान। अर्जुन और नाग कन्या उलूपी का बेटा।",
+   "broll": [
+    "ai:ancient Indian archer Arjuna with bow standing beside a graceful Naga princess Ulupi with serpent hood crown, river palace, traditional Indian epic painting style",
+    "ai:young ancient Indian warrior prince with serpent emblem armour and golden crown, proud face, temple background, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "लेकिन असली बात अब है। युद्ध से पहले, श्रीकृष्ण ने युधिष्ठिर से कहा, जीत के लिए, माँ काली को, एक सच्चे योद्धा का बलिदान देना होगा।",
+   "broll": [
+    "id:9252299",
+    "ai:fierce Goddess Kali statue in a dark ancient temple lit by fire torches, red and black tones, respectful traditional Indian art",
+    "ai:Pandava war camp at night with fires and tents, ancient India, ominous sky"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "ये कहानी पहली बार सुन रहे हो, तो कमेंट में लिखो, जय श्री कृष्ण।",
+   "broll": [
+    "id:8674031"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "कौन जाएगा? तमिल कथा के अनुसार, इरावान ख़ुद आगे आया। उसने बस एक इच्छा रखी। मरने से पहले, मेरी शादी हो।",
+   "broll": [
+    "id:9252303",
+    "ai:young Indian warrior prince in golden armour sitting alone in a tent holding a marigold flower garland in his hands, thoughtful sad face, oil lamp light, Mahabharata era",
+    "ai:young warrior prince Iravan stepping forward with folded hands before Krishna and the Pandava brothers in a war tent, brave face, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "पर कौन सी लड़की, सिर्फ़ एक रात के लिए, विधवा बनना चाहेगी? कोई तैयार नहीं हुई।",
+   "broll": [
+    "ai:empty ancient Indian wedding mandap with unlit fire and scattered marigold flowers at night, lonely mood, blue moonlight",
+    "ai:village women in ancient India turning away and walking off at dusk, seen from behind, sad atmosphere, traditional painting style"
+   ]
+  },
+  {
+   "mood": "shock",
+   "say": "तब श्रीकृष्ण ने, मोहिनी का रूप लिया... और ख़ुद इरावान से शादी की!",
+   "broll": [
+    "id:8674031",
+    "ai:ancient Indian wedding ceremony, bride in full red saree and veil and young warrior groom in golden armour exchanging marigold garlands beside a sacred fire, flower petals falling"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "अगली सुबह, इरावान ने बलिदान दिया। और कहते हैं, मोहिनी बने कृष्ण, एक विधवा की तरह रोए।",
+   "broll": [
+    "ai:young warrior prince walking alone toward a dark Kali temple at sunrise, seen from behind, long shadow, solemn mood, traditional Indian painting style",
+    "ai:Indian woman in a plain white saree with her head covered, weeping with face in hands beside a small sacred fire at dawn, broken glass bangles on the floor, fully clothed, sorrowful"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "आज भी, तमिलनाडु के कूवागम गाँव में, हर साल, ये शादी और ये विदाई, फिर से निभाई जाती है।",
+   "broll": [
+    "ai:South Indian village temple festival at night in Tamil Nadu, huge crowd, colourful lamps and flowers, gopuram tower, wide shot",
+    "ai:large painted wooden face of the deity Aravan with big moustache and crown on a festival chariot, Tamil Nadu temple festival, marigolds"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "जो दूसरों के लिए, अपना सब कुछ दे देता है, उसका नाम, भगवान ख़ुद अमर कर देते हैं।",
+   "broll": [
+    "ai:single clay diya oil lamp with a bright flame on an ancient temple floor, dark background, close-up",
+    "ai:hands of a person offering a glowing clay diya lamp at a temple at night, warm light, close-up"
+   ]
+  },
+  {
+   "mood": "cta",
+   "say": "ये कहानी उस इंसान को भेजो, जो हमेशा दूसरों के लिए जीता है। और फ़ॉलो कर लो, कल की कहानी, और भी अनसुनी है।",
+   "broll": [
+    "id:9252299",
+    "ai:rows of glowing diyas on temple steps at night, river reflection, ancient India",
+    "ai:rows of glowing clay diyas on ancient stone temple steps beside a river at night, reflections in water"
+   ]
+  }
+ ]
+}

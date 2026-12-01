@@ -528,12 +528,12 @@ def add_cover(c, out, work, total):
         CV.story(bg, png, c["line1"], c.get("line2", ""), c.get("tag", ""))
     clip = os.path.join(work, "cover.mp4")
     sh("ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", png, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-       "-t", "0.6", "-r", str(FPS), "-vf", f"scale={W}:{H},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+       "-t", "0.6", "-r", str(FPS), "-vf", f"scale={W}:{H},setsar=1,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
        "-c:a", "aac", "-b:a", "192k", clip)
     tmp = out + ".tmp.mp4"
     first = c.get("position") == "start"
-    order = "[1:v][1:a][0:v][0:a]" if first else "[0:v][0:a][1:v][1:a]"
-    sh("ffmpeg", "-y", "-v", "error", "-i", out, "-i", clip, "-filter_complex", f"{order}concat=n=2:v=1:a=1[v][a]",
+    order = "[1v][1:a][0v][0:a]" if first else "[0v][0:a][1v][1:a]"
+    sh("ffmpeg", "-y", "-v", "error", "-i", out, "-i", clip, "-filter_complex", f"[0:v]setsar=1[0v];[1:v]setsar=1[1v];{order}concat=n=2:v=1:a=1[v][a]",
        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp)
     os.replace(tmp, out)
