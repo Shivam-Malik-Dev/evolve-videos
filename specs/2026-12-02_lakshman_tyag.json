@@ -1,0 +1,106 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "devotional_bg.mp3",
+ "bells": false,
+ "seed": 23,
+ "hook_text": "राम ने लक्ष्मण को\nदिया *मृत्युदंड*?",
+ "cover": {
+  "kind": "story",
+  "bg": "ai:lone ancient Indian prince with bow and quiver standing at the edge of the Sarayu river at dawn, seen from behind, golden mist, royal Ayodhya palace far away on the shore, dramatic backlight, traditional Indian epic painting style, vertical portrait",
+  "line1": "भाई का त्याग",
+  "line2": "राम ने ऐसा क्यों किया?",
+  "tag": "रामायण की अनसुनी कहानी"
+ },
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "श्री राम ने, अपने सबसे प्यारे भाई लक्ष्मण को, ख़ुद मृत्युदंड दिया था... क्यों?",
+   "broll": [
+    "id:9252314",
+    "ai:ancient royal court of Ayodhya, golden throne in a grand hall, dramatic shafts of light, empty and silent, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "रावण के वध के बाद, एक दिन, एक तपस्वी, राम से मिलने आया।",
+   "broll": [
+    "ai:ancient city of Ayodhya with golden palaces and temples on the Sarayu river at sunrise, flags, peaceful, wide shot, traditional Indian epic painting style",
+    "ai:mysterious old ascetic in saffron robes with a wooden staff walking up the marble steps of a golden palace, seen from behind, long shadow"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "वो असल में, काल था। उसकी शर्त थी, हमारी बात कोई नहीं सुनेगा। जो बीच में आया, उसे मृत्युदंड।",
+   "broll": [
+    "ai:dark hooded cosmic figure made of shadows and stars with a glowing hourglass, inside an ancient Indian palace chamber, ominous, cinematic",
+    "ai:huge carved wooden palace door of an ancient Indian palace slowly closing, oil lamps on the walls, ominous low light"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "राम ने वचन दिया। और दरवाज़े पर, लक्ष्मण को खड़ा कर दिया।",
+   "broll": [
+    "id:9252303",
+    "ai:ancient Indian warrior prince with bow and quiver guarding a huge closed golden palace door, seen from the side, torchlight, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "लेकिन असली बात अब है। तभी वहाँ पहुँचे, ऋषि दुर्वासा। बोले, राम से अभी मिलना है! वरना, पूरे रघुवंश को श्राप दे दूँगा!",
+   "broll": [
+    "ai:furious old Indian sage with long white matted hair and beard, rudraksha beads, raising his hand to curse, fire and dark storm clouds behind him, traditional Indian epic painting style",
+    "ai:dark storm clouds with lightning over an ancient Indian golden palace at night, ominous, wide shot"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "ये कहानी पहली बार सुन रहे हो, तो कमेंट में लिखो, जय श्री राम।",
+   "broll": [
+    "ai:golden glowing bow and arrow resting on red silk in front of a lit temple diya, dark background, close-up"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "लक्ष्मण ने सोचा, मेरी जान चली जाए, पर भैया का वंश बचे। और वो, अंदर चले गए।",
+   "broll": [
+    "id:9252305",
+    "ai:warrior prince silhouette pushing open a huge golden palace door, bright light flooding out of the room, seen from behind, dramatic",
+    "ai:old angry sage with white matted hair standing at a palace doorway while a young warrior prince bows before him with folded hands, torchlight, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "shock",
+   "say": "वचन तोड़ें, या भाई को खोएँ? राम के सामने, सबसे बड़ा धर्मसंकट था। गुरु वशिष्ठ ने कहा, अपनों का त्याग, मृत्यु के बराबर है।",
+   "broll": [
+    "ai:ancient Indian king in golden crown sitting on a throne with his head in his hands, torn between duty and love, dark palace hall, oil lamp light, seen from the side",
+    "ai:wise old Indian royal guru with white beard in saffron robes speaking gravely in a palace hall, oil lamps, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "भारी मन से, राम ने, लक्ष्मण का त्याग कर दिया। लक्ष्मण चुपचाप, सरयू नदी के किनारे गए... और वहीं, अपने प्राण त्याग दिए।",
+   "broll": [
+    "ai:lone ancient Indian prince with bow walking away along a misty river bank at dawn, seen from behind, long shadow, sorrowful mood, traditional Indian painting style",
+    "ai:calm Sarayu river at dawn with golden mist and a single clay diya floating on the water, serene and sad, wide shot"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "जिसने चौदह साल, राम की परछाईं बनकर बिताए, उसने आख़िरी पल में भी, राम का वचन बचाया।",
+   "broll": [
+    "ai:two ancient Indian princes with bows walking together through a deep forest during exile, seen from behind, sunbeams through the trees, traditional Indian epic painting style",
+    "ai:glowing clay oil lamp diya with a single bright flame placed on a stone floor of an ancient temple, darkness around, warm close-up photo"
+   ]
+  },
+  {
+   "mood": "cta",
+   "say": "ये कहानी, उस भाई या बहन को भेजो, जो हमेशा तुम्हारे साथ खड़ा रहा। और फ़ॉलो कर लो, कल की कहानी, और भी अनसुनी है।",
+   "broll": [
+    "id:9252314",
+    "ai:ancient Indian prince with bow standing on a stone river ghat at golden sunset, seen from behind, temples on the far shore, traditional Indian epic painting style",
+    "ai:rows of glowing clay diyas on ancient stone ghats beside the Sarayu river at night, reflections in water"
+   ]
+  }
+ ]
+}
