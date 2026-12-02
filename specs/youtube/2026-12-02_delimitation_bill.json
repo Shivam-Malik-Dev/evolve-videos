@@ -1,0 +1,609 @@
+{
+ "title": "परिसीमन बिल 2026: लोकसभा में पास, आगे क्या?",
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "doc_bg.mp3",
+ "music_volume": 0.8,
+ "rate": "+10%",
+ "seed": 17,
+ "avoid_tags": [
+  "cartoon",
+  "halloween",
+  "anime",
+  "zombie",
+  "blood",
+  "beach",
+  "synthwave",
+  "retro",
+  "neon",
+  "robot",
+  "christmas",
+  "wedding",
+  "woman",
+  "girl",
+  "man",
+  "face",
+  "portrait",
+  "model",
+  "selfie",
+  "smartphone",
+  "phone",
+  "europe",
+  "church",
+  "flag",
+  "usa"
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "blocks": [
+    {
+     "mood": "hook",
+     "say": "सोचो... देश की संसद में, एक ही झटके में, क़रीब तीन सौ नई सीटें जुड़ जाएँ! और हर सीट के पीछे, एक सवाल हो... किस राज्य की आवाज़, कितनी बड़ी?",
+     "broll": [
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people",
+      "ai:Indian Lok Sabha chamber with green benches, crowded debate seen from the back of the visitors gallery, warm light, wide angle, no faces",
+      "ai:rows of empty green parliament benches with glowing desk microphones, symbolic, warm light, cinematic"
+     ]
+    },
+    {
+     "mood": "tense",
+     "say": "अप्रैल में, यही प्लान, लोकसभा में गिर गया था। लेकिन अब, सिर्फ़ सात महीने बाद, वही बहस, फिर लौट आई है। और इस बार, नतीजा अलग है।",
+     "broll": [
+      "ai:electronic voting results board glowing in a dark parliament chamber, numbers on screen, cinematic close-up",
+      "ai:Indian Parliament building at night with lights on, motion of cars, long exposure, cinematic"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "ये कहानी है, परिसीमन की। यानी डीलिमिटेशन की। आज हम आसान भाषा में समझेंगे, ये है क्या, ये लड़ाई पचास साल पुरानी क्यों है, और दोनों पक्ष, क्या कहते हैं। वीडियो आख़िर तक देखना।",
+     "broll": [
+      "ai:old government files and the Constitution of India book on a wooden desk, dramatic window light, dust, cinematic",
+      "ai:two stacks of paper ballots on a wooden table, one tall stack and one short stack, under a spotlight, symbolic, cinematic"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "भाग 1\nअभी क्या चल रहा है?",
+   "blocks": [
+    {
+     "mood": "neutral",
+     "say": "सबसे पहले, ताज़ा ख़बर। ये वीडियो, दो दिसंबर की सुबह तक की जानकारी पर बना है।",
+     "viz": {
+      "type": "text",
+      "text": "2 दिसंबर 2026, सुबह तक",
+      "sub": "ताज़ा स्थिति"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "छब्बीस नवंबर को, सरकार ने संसद की विशेष बैठक बुलाई। सत्ताईस नवंबर को, केंद्रीय कैबिनेट ने, नए बिलों को मंज़ूरी दी।",
+     "broll": [
+      "ai:Indian Parliament building at night with lights on, motion of cars, long exposure, cinematic",
+      "ai:old government files and the Constitution of India book on a wooden desk, dramatic window light, dust, cinematic"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "फिर, तीस नवंबर को, क़ानून मंत्री अर्जुन राम मेघवाल ने, लोकसभा में तीन बिल पेश किए। संविधान का एक सौ बत्तीसवाँ संशोधन बिल। परिसीमन, दूसरा बिल। और केंद्र शासित प्रदेशों से जुड़ा, एक बिल।",
+     "viz": {
+      "type": "flow",
+      "nodes": [
+       "132वाँ संशोधन",
+       "परिसीमन बिल",
+       "UT बिल"
+      ],
+      "labels": [
+       "+",
+       "+"
+      ],
+      "note": "30 नवंबर 2026 • लोकसभा में पेश"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "बहस, देर रात तक चली। रिपोर्टों के मुताबिक़, रात क़रीब एक बजे तक। आरोप लगे, जवाब आए, और सदन में ख़ूब हंगामा हुआ।",
+     "broll": [
+      "ai:Indian Lok Sabha chamber with green benches, crowded debate seen from the back of the visitors gallery, warm light, wide angle, no faces",
+      "ai:Indian Parliament building at night with lights on, motion of cars, long exposure, cinematic"
+     ]
+    },
+    {
+     "mood": "shock",
+     "say": "और फिर, एक दिसंबर को, वोटिंग हुई। रिपोर्टों के मुताबिक़, तीन सौ तिरसठ वोट पक्ष में! और एक सौ छियासठ, विरोध में! कुछ रिपोर्टों में, ये आँकड़ा तीन सौ बासठ भी बताया गया है।",
+     "viz": {
+      "type": "text",
+      "text": "पक्ष में 363 • विरोध में 166",
+      "sub": "लोकसभा • 1 दिसंबर 2026 (रिपोर्टों के मुताबिक़)"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "संविधान संशोधन के लिए, सदन में मौजूद और वोट देने वाले सदस्यों का, दो-तिहाई बहुमत चाहिए। ये आँकड़ा, क़रीब तीन सौ बावन बनता था। यानी बिल, क़रीब दस-ग्यारह वोटों के अंतर से, ये रेखा पार कर गया।",
+     "viz": {
+      "type": "text",
+      "text": "ज़रूरी: ~352 • मिले: ~363",
+      "sub": "दो-तिहाई बहुमत (उपस्थित और मतदान करने वाले)"
+     }
+    },
+    {
+     "mood": "warm",
+     "say": "तीनों बिल, लोकसभा से पास हो गए। इस बार, कुछ ऐसी पार्टियों ने भी समर्थन किया, जो पहले विरोध में थीं। जैसे तमिलनाडु की डीएमके, और एनसीपी, शरद पवार गुट। आंध्र प्रदेश की टीडीपी ने भी, बिल का समर्थन किया।",
+     "broll": [
+      "ai:Indian Lok Sabha chamber with green benches, crowded debate seen from the back of the visitors gallery, warm light, wide angle, no faces",
+      "ai:Chennai Marina beach skyline and lighthouse at sunrise, wide cinematic shot"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "वहीं, कांग्रेस, समाजवादी पार्टी, और तृणमूल कांग्रेस समेत, इंडिया गठबंधन की पार्टियों ने, विरोध किया।",
+     "broll": [
+      "ai:Indian Lok Sabha chamber with green benches, crowded debate seen from the back of the visitors gallery, warm light, wide angle, no faces",
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people"
+     ]
+    },
+    {
+     "mood": "tense",
+     "say": "अब, अगला पड़ाव है, राज्यसभा। रिपोर्टों के मुताबिक़, वहाँ बहस, दो दिसंबर को होनी है। इस वीडियो के लिखे जाने तक, राज्यसभा का वोट, बाक़ी है।",
+     "broll": [
+      "ai:Indian Rajya Sabha chamber with red benches, wide angle from gallery, dramatic light, no faces",
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "और राज्यसभा के बाद भी, कहानी ख़त्म नहीं होती। ऐसे संशोधन को, कम से कम आधे राज्यों की विधानसभाओं की मंज़ूरी चाहिए। उसके बाद, राष्ट्रपति की मंज़ूरी।",
+     "viz": {
+      "type": "flow",
+      "nodes": [
+       "लोकसभा (पास)",
+       "राज्यसभा ?",
+       "आधे राज्य",
+       "राष्ट्रपति"
+      ],
+      "labels": [
+       "",
+       "",
+       ""
+      ],
+      "note": "2 दिसंबर सुबह तक की स्थिति"
+     }
+    }
+   ]
+  },
+  {
+   "title": "भाग 2\nपरिसीमन है क्या?",
+   "blocks": [
+    {
+     "mood": "neutral",
+     "say": "अब, असली सवाल। परिसीमन होता क्या है? आसान भाषा में, चुनावी नक्शे को, दोबारा बनाना।",
+     "broll": [
+      "ai:officials studying a large district map of India spread on a table with markers and rulers, seen from above, no faces",
+      "ai:rows of empty green parliament benches with glowing desk microphones, symbolic, warm light, cinematic"
+     ]
+    },
+    {
+     "mood": "warm",
+     "say": "सोचो, एक क्लास में, हर बेंच पर, बराबर बच्चे बैठने चाहिए। अगर एक तरफ़ भीड़ बढ़ जाए, तो बेंच दोबारा बाँटनी पड़ती हैं। परिसीमन भी यही है। आबादी बदलती है, तो सीटें और उनकी सीमाएँ, दोबारा तय होती हैं।",
+     "broll": [
+      "ai:huge crowd of Indian voters in a long queue outside a polling booth, seen from far, morning light, no faces",
+      "ai:Indian census enumerator with a clipboard at the door of a village house, seen from behind, warm afternoon light, no faces"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "संविधान कहता था, हर जनगणना के बाद, सीटें फिर से बाँटी जाएँ। उन्नीस सौ बावन की पहली लोकसभा में, चार सौ नवासी सीटें थीं। फिर, जनगणना के साथ सीटें बढ़ती गईं।",
+     "viz": {
+      "type": "text",
+      "text": "1952: 489 सीटें",
+      "sub": "पहली लोकसभा"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "उन्नीस सौ इकहत्तर की जनगणना के आधार पर, राज्यों को जो सीटें मिलीं, वही आज तक चल रही हैं। कुल पाँच सौ तैंतालीस।",
+     "viz": {
+      "type": "india_map",
+      "title": "आज की लोकसभा: 543 सीटें",
+      "values": {
+       "Uttar Pradesh": 80,
+       "Maharashtra": 48,
+       "West Bengal": 42,
+       "Bihar": 40,
+       "Tamil Nadu": 39,
+       "Madhya Pradesh": 29,
+       "Karnataka": 28,
+       "Gujarat": 26,
+       "Andhra Pradesh": 25,
+       "Rajasthan": 25,
+       "Odisha": 21,
+       "Kerala": 20,
+       "Telangana": 17,
+       "Assam": 14,
+       "Jharkhand": 14,
+       "Punjab": 13,
+       "Chhattisgarh": 11,
+       "Haryana": 10,
+       "Delhi": 7,
+       "Jammu and Kashmir": 5,
+       "Uttarakhand": 5,
+       "Himachal Pradesh": 4,
+       "Arunachal Pradesh": 2,
+       "Goa": 2,
+       "Manipur": 2,
+       "Meghalaya": 2,
+       "Tripura": 2,
+       "Mizoram": 1,
+       "Nagaland": 1,
+       "Sikkim": 1
+      },
+      "suffix": "",
+      "labels": [
+       "Uttar Pradesh",
+       "Bihar",
+       "Tamil Nadu",
+       "Kerala",
+       "Maharashtra"
+      ],
+      "note": "आधार: 1971 की जनगणना"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "फिर आया, उन्नीस सौ छिहत्तर। बयालीसवाँ संविधान संशोधन। सीटों की गिनती, दो हज़ार एक तक, फ़्रीज़ कर दी गई।",
+     "broll": [
+      "ai:old government files and the Constitution of India book on a wooden desk, dramatic window light, dust, cinematic",
+      "ai:1970s Indian family planning poster style painting of a small happy family, vintage colours, illustration, no text"
+     ]
+    },
+    {
+     "mood": "warm",
+     "say": "वजह? उस दौर में, सरकार परिवार नियोजन पर ज़ोर दे रही थी। डर था, कि जो राज्य आबादी पर क़ाबू पाएँगे, उनकी सीटें घट जाएँगी। यानी अच्छे काम की, सज़ा मिलेगी।",
+     "broll": [
+      "ai:1970s Indian family planning poster style painting of a small happy family, vintage colours, illustration, no text",
+      "ai:huge crowd of Indian voters in a long queue outside a polling booth, seen from far, morning light, no faces"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "दो हज़ार एक में, चौरासीवें संशोधन ने, ये फ़्रीज़, दो हज़ार छब्बीस के बाद की पहली जनगणना तक बढ़ा दिया। सीमाएँ, दो हज़ार एक की जनगणना से बदलीं, पर हर राज्य की सीटें, वही रहीं।",
+     "viz": {
+      "type": "flow",
+      "nodes": [
+       "1971 जनगणना",
+       "1976: फ़्रीज़",
+       "2001: बढ़ा",
+       "2026 के बाद?"
+      ],
+      "labels": [
+       "",
+       "",
+       ""
+      ],
+      "note": "राज्यों की सीटें 50 साल से नहीं बदलीं"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "अब, दो हज़ार छब्बीस आ गया। और अगली जनगणना, दो हज़ार सत्ताईस में होनी है। यानी, पचास साल पुराना ताला, खुलने वाला है।",
+     "broll": [
+      "ai:Indian census enumerator with a clipboard at the door of a village house, seen from behind, warm afternoon light, no faces",
+      "ai:big glowing question mark made of light floating in a dark empty parliament hall, symbolic, cinematic"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "भाग 3\nअप्रैल में क्या हुआ?",
+   "blocks": [
+    {
+     "mood": "neutral",
+     "say": "सोलह अप्रैल, दो हज़ार छब्बीस। सरकार ने, संविधान का एक सौ इकतीसवाँ संशोधन बिल पेश किया। साथ में, परिसीमन बिल।",
+     "broll": [
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people",
+      "ai:old government files and the Constitution of India book on a wooden desk, dramatic window light, dust, cinematic"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "प्रस्ताव था, लोकसभा की अधिकतम सीमा, पाँच सौ पचास से बढ़ाकर, आठ सौ पचास करना। और परिसीमन, दो हज़ार ग्यारह की जनगणना से।",
+     "viz": {
+      "type": "text",
+      "text": "550 से 850",
+      "sub": "लोकसभा की अधिकतम सीमा (प्रस्ताव)"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "दक्षिण के कई राज्यों में चिंता हुई। अगर सीटें आबादी से बँटीं, तो उनका हिस्सा घट सकता है।",
+     "broll": [
+      "ai:two stacks of paper ballots on a wooden table, one tall stack and one short stack, under a spotlight, symbolic, cinematic",
+      "ai:Chennai Marina beach skyline and lighthouse at sunrise, wide cinematic shot"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "PRS लेजिस्लेटिव रिसर्च के एक अनुमान के मुताबिक़, अगर कुल सीटें इतनी ही रहतीं, और दो हज़ार ग्यारह की आबादी से बँटतीं, तो तमिलनाडु की सीटें, उनतालीस से बत्तीस हो जातीं। केरल, बीस से पंद्रह। और उत्तर प्रदेश, अस्सी से नवासी।",
+     "viz": {
+      "type": "text",
+      "text": "तमिलनाडु 39 से 32 • केरल 20 से 15\nबिहार 40 से 46 • उ.प्र. 80 से 89",
+      "sub": "PRS अनुमान: 2011 की आबादी से, कुल सीटें लगभग बराबर रखकर"
+     }
+    },
+    {
+     "mood": "shock",
+     "say": "सत्रह अप्रैल को, वोटिंग हुई। दो सौ अट्ठानबे वोट पक्ष में, दो सौ तीस विरोध में। दो-तिहाई बहुमत नहीं मिला! और संविधान संशोधन, गिर गया!",
+     "viz": {
+      "type": "text",
+      "text": "पक्ष में 298 • विरोध में 230",
+      "sub": "लोकसभा • 17 अप्रैल 2026 • दो-तिहाई नहीं मिला"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "इसके बाद, सरकार ने, परिसीमन बिल और केंद्र शासित प्रदेशों वाला बिल, वापस ले लिया। लगा, बात यहीं ख़त्म।",
+     "broll": [
+      "ai:old government files and the Constitution of India book on a wooden desk, dramatic window light, dust, cinematic",
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "भाग 4\nनया बिल क्या कहता है?",
+   "blocks": [
+    {
+     "mood": "neutral",
+     "say": "लेकिन नवंबर में, नया फ़ॉर्मूला आया। पहली बात, लोकसभा की अधिकतम सीमा, आठ सौ पचास। राज्यों से आठ सौ पंद्रह तक, और केंद्र शासित प्रदेशों से, पैंतीस तक।",
+     "viz": {
+      "type": "text",
+      "text": "850 अधिकतम",
+      "sub": "815 राज्य • 35 केंद्र शासित प्रदेश"
+     }
+    },
+    {
+     "mood": "warm",
+     "say": "दूसरी, और सबसे बड़ी बात। हर राज्य की सीटें, बराबर पचास प्रतिशत बढ़ेंगी। किसी की सीट, घटेगी नहीं।",
+     "viz": {
+      "type": "india_map",
+      "title": "हर राज्य +50% (अनुमान)",
+      "values": {
+       "Uttar Pradesh": 120,
+       "Maharashtra": 72,
+       "West Bengal": 63,
+       "Bihar": 60,
+       "Tamil Nadu": 59,
+       "Madhya Pradesh": 44,
+       "Karnataka": 42,
+       "Gujarat": 39,
+       "Andhra Pradesh": 38,
+       "Rajasthan": 38,
+       "Odisha": 32,
+       "Kerala": 30,
+       "Telangana": 26,
+       "Assam": 21,
+       "Jharkhand": 21,
+       "Punjab": 20,
+       "Chhattisgarh": 17,
+       "Haryana": 15,
+       "Delhi": 11,
+       "Jammu and Kashmir": 8,
+       "Uttarakhand": 8,
+       "Himachal Pradesh": 6,
+       "Arunachal Pradesh": 3,
+       "Goa": 3,
+       "Manipur": 3,
+       "Meghalaya": 3,
+       "Tripura": 3,
+       "Mizoram": 2,
+       "Nagaland": 2,
+       "Sikkim": 2
+      },
+      "suffix": "",
+      "labels": [
+       "Uttar Pradesh",
+       "Bihar",
+       "Tamil Nadu",
+       "Kerala",
+       "Maharashtra"
+      ],
+      "note": "PRS अनुमान: कुल ~824 सीटें"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "PRS के अनुमान से, उत्तर प्रदेश, अस्सी से एक सौ बीस। महाराष्ट्र, अड़तालीस से बहत्तर। तमिलनाडु, उनतालीस से उनसठ। केरल, बीस से तीस। और कुल, क़रीब आठ सौ चौबीस सीटें।",
+     "viz": {
+      "type": "text",
+      "text": "उ.प्र. 80 से 120 • महाराष्ट्र 48 से 72\nतमिलनाडु 39 से 59 • केरल 20 से 30",
+      "sub": "हर राज्य +50% • PRS अनुमान: कुल ~824"
+     }
+    },
+    {
+     "mood": "shock",
+     "say": "तीसरी बात... हर राज्य का हिस्सा, दो हज़ार इक्यावन तक, फ़्रीज़! यानी अनुपात, वही रहेगा, जो उन्नीस सौ इकहत्तर की जनगणना से तय हुआ था।",
+     "viz": {
+      "type": "bigtext",
+      "text": "2051 तक फ़्रीज़",
+      "sub": "राज्यों का अनुपात: 1971 की जनगणना वाला"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "चौथी, विधानसभाओं की सीटें भी, पचास प्रतिशत बढ़ेंगी। अधिकतम सीमा, पाँच सौ से, छह सौ पचास।",
+     "broll": [
+      "ai:Indian state assembly building with dome at sunset, dramatic sky, cinematic wide shot, no people",
+      "ai:rows of empty green parliament benches with glowing desk microphones, symbolic, warm light, cinematic"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "पाँचवीं, सीमाएँ एक परिसीमन आयोग बनाएगा। इसके अध्यक्ष, सुप्रीम कोर्ट के मौजूदा या पूर्व जज होंगे। साथ में, मुख्य चुनाव आयुक्त या उनके नामित चुनाव आयुक्त, और राज्य चुनाव आयुक्त। हर राज्य के पाँच सांसद, और पाँच विधायक, सहयोगी सदस्य होंगे, लेकिन वोट नहीं दे पाएँगे।",
+     "broll": [
+      "ai:officials studying a large district map of India spread on a table with markers and rulers, seen from above, no faces",
+      "ai:old government files and the Constitution of India book on a wooden desk, dramatic window light, dust, cinematic"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "आधार होगी, आख़िरी प्रकाशित जनगणना। फ़िलहाल, वो है, दो हज़ार ग्यारह।",
+     "broll": [
+      "ai:Indian census enumerator with a clipboard at the door of a village house, seen from behind, warm afternoon light, no faces",
+      "ai:hands counting paper ballots on a long wooden table under a lamp, close-up, cinematic"
+     ]
+    },
+    {
+     "mood": "warm",
+     "say": "और छठी बात, महिला आरक्षण। लोकसभा और विधानसभाओं में, एक-तिहाई सीटें महिलाओं के लिए। ये, पहले परिसीमन के बाद, पंद्रह साल के लिए लागू होगा। सरकार का कहना है, ये दो हज़ार उनतीस के चुनाव से पहले हो सकता है।",
+     "broll": [
+      "ai:silhouettes of Indian women in sarees walking toward a grand government building at sunrise, seen from behind, hopeful, cinematic",
+      "ai:close-up of a finger with indelible election ink mark in India, shallow depth of field, warm light"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "भाग 5\nदोनों पक्ष क्या कहते हैं?",
+   "blocks": [
+    {
+     "mood": "neutral",
+     "say": "अब, बहस के दोनों पक्ष। पहले, सरकार और समर्थकों की बात, उन्हीं के तर्कों में।",
+     "broll": [
+      "ai:golden balance scale on a dark wooden table, dramatic spotlight, symbolic, cinematic",
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people"
+     ]
+    },
+    {
+     "mood": "warm",
+     "say": "पहला तर्क। किसी राज्य की सीट, कम नहीं होगी। हर राज्य को, पचास प्रतिशत ज़्यादा सीटें मिलेंगी। और राज्यों का आपसी संतुलन, वैसा ही रहेगा।",
+     "broll": [
+      "ai:rows of empty green parliament benches with glowing desk microphones, symbolic, warm light, cinematic",
+      "ai:Indian Lok Sabha chamber with green benches, crowded debate seen from the back of the visitors gallery, warm light, wide angle, no faces"
+     ]
+    },
+    {
+     "mood": "warm",
+     "say": "दूसरा तर्क। महिला आरक्षण, जल्दी लागू होगा। प्रधानमंत्री ने सदन में कहा, परिसीमन दो हज़ार उनतीस से पहले हो, नहीं तो ये, दो हज़ार चौंतीस तक टल जाएगा।",
+     "broll": [
+      "ai:silhouettes of Indian women in sarees walking toward a grand government building at sunrise, seen from behind, hopeful, cinematic",
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "तीसरा तर्क। गृह मंत्री अमित शाह के मुताबिक़, अनुसूचित जाति और जनजाति की आरक्षित सीटें भी बढ़ेंगी। और डीएमके ने कहा, तमिलनाडु का, सात दशमलव एक आठ प्रतिशत हिस्सा, सुरक्षित रहा।",
+     "viz": {
+      "type": "text",
+      "text": "तमिलनाडु: 7.18% हिस्सा",
+      "sub": "डीएमके का दावा: अनुपात सुरक्षित"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "अब, विरोधियों की बात, उन्हीं के तर्कों में। पहला सवाल। अगर अनुपात, दो हज़ार इक्यावन तक, उन्नीस सौ इकहत्तर वाला रहा, तो जिन राज्यों की आबादी तेज़ी से बढ़ी, वहाँ के वोटर का, वज़न कम हो जाता है।",
+     "broll": [
+      "ai:crowded street in Varanasi or Patna with rickshaws and people, wide cinematic, no close faces",
+      "ai:huge crowd of Indian voters in a long queue outside a polling booth, seen from far, morning light, no faces"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "PRS के मुताबिक़, इस बिल के तहत, आबादी के हिसाब से, तमिलनाडु को राष्ट्रीय औसत से, क़रीब बत्तीस प्रतिशत ज़्यादा प्रतिनिधित्व मिलेगा। और बिहार को, क़रीब बाईस प्रतिशत कम।",
+     "viz": {
+      "type": "text",
+      "text": "तमिलनाडु: औसत से ~32% ज़्यादा\nबिहार: औसत से ~22% कम",
+      "sub": "आबादी के हिसाब से प्रतिनिधित्व • PRS"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "दूसरा सवाल। राज्यसभा की सीटें नहीं बढ़ रहीं। PRS के मुताबिक़, लोकसभा और राज्यसभा का अनुपात, क़रीब दो दशमलव दो से, तीन दशमलव तीन हो जाएगा। संयुक्त बैठक में, इसका असर पड़ सकता है।",
+     "viz": {
+      "type": "text",
+      "text": "2.2 : 1 से 3.3 : 1",
+      "sub": "लोकसभा : राज्यसभा (PRS)"
+     }
+    },
+    {
+     "mood": "neutral",
+     "say": "तीसरा, मंत्रियों की अधिकतम संख्या भी, लोकसभा के पंद्रह प्रतिशत से जुड़ी है। यानी, इक्यासी से बढ़कर, क़रीब एक सौ तेईस।",
+     "viz": {
+      "type": "text",
+      "text": "81 से ~123",
+      "sub": "केंद्रीय मंत्रिपरिषद की अधिकतम सीमा (PRS)"
+     }
+    },
+    {
+     "mood": "tense",
+     "say": "चौथा, विपक्ष के कई नेताओं ने, परिसीमन को महिला आरक्षण से जोड़ने पर, सवाल उठाया। कुछ ने, पंद्रह साल पुरानी जनगणना पर। और शशि थरूर ने कहा, मोर रिप्रेज़ेंटेटिव्स, लेस रिप्रेज़ेंटेशन। यानी, सांसद ज़्यादा, प्रतिनिधित्व कम।",
+     "broll": [
+      "ai:Indian Lok Sabha chamber with green benches, crowded debate seen from the back of the visitors gallery, warm light, wide angle, no faces",
+      "ai:big glowing question mark made of light floating in a dark empty parliament hall, symbolic, cinematic"
+     ]
+    },
+    {
+     "mood": "sad",
+     "say": "कर्नाटक के मुख्यमंत्री ने, इसे लोकतंत्र की हार बताया, और कहा, दक्षिण की आवाज़ कमज़ोर होगी। झारखंड के मुख्यमंत्री ने, इसे ऐतिहासिक अन्याय कहा।",
+     "broll": [
+      "ai:Chennai Marina beach skyline and lighthouse at sunrise, wide cinematic shot",
+      "ai:two stacks of paper ballots on a wooden table, one tall stack and one short stack, under a spotlight, symbolic, cinematic"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "यानी, अजीब बात ये है... अप्रैल में, डर था, कि दक्षिण की सीटें घटेंगी। अब, फ़्रीज़ से, दक्षिण की कई पार्टियाँ संतुष्ट हैं। और अब, सवाल उठ रहा है, कि बराबर वोट, बराबर ताक़त का क्या?",
+     "broll": [
+      "ai:two stacks of paper ballots on a wooden table, one tall stack and one short stack, under a spotlight, symbolic, cinematic",
+      "ai:golden balance scale on a dark wooden table, dramatic spotlight, symbolic, cinematic"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "भाग 6\nआगे क्या?",
+   "blocks": [
+    {
+     "mood": "neutral",
+     "say": "अब, आगे क्या होगा? पहले, राज्यसभा में बहस और वोट। अगर वहाँ भी, दो-तिहाई बहुमत मिला, तो बिल राज्यों के पास जाएगा।",
+     "broll": [
+      "ai:Indian Rajya Sabha chamber with red benches, wide angle from gallery, dramatic light, no faces",
+      "ai:Indian state assembly building with dome at sunset, dramatic sky, cinematic wide shot, no people"
+     ]
+    },
+    {
+     "mood": "neutral",
+     "say": "आधे राज्यों की मंज़ूरी के बाद, राष्ट्रपति के हस्ताक्षर। फिर, परिसीमन आयोग बनेगा। आयोग, हर राज्य का ड्राफ़्ट नक्शा छापेगा, लोगों की राय लेगा, और फिर अंतिम फ़ैसला।",
+     "broll": [
+      "ai:grand Rashtrapati Bhavan in New Delhi at sunrise, wide shot, symmetric, cinematic",
+      "ai:officials studying a large district map of India spread on a table with markers and rulers, seen from above, no faces"
+     ]
+    },
+    {
+     "mood": "tense",
+     "say": "और ये सब, दो हज़ार उनतीस के चुनाव से पहले, हो पाएगा या नहीं, यही अगला बड़ा सवाल है।",
+     "broll": [
+      "ai:long empty highway through India toward sunrise, symbolic journey, cinematic wide shot",
+      "ai:big glowing question mark made of light floating in a dark empty parliament hall, symbolic, cinematic"
+     ]
+    },
+    {
+     "mood": "warm",
+     "say": "एक बात तय है। आने वाले सालों में, आप जिस सीट पर वोट देते हैं, उसकी सीमा, और शायद उसका नाम भी, बदल सकता है। इसलिए, ये बहस, सिर्फ़ नेताओं की नहीं, हम सबकी है।",
+     "broll": [
+      "ai:close-up of a finger with indelible election ink mark in India, shallow depth of field, warm light",
+      "ai:huge crowd of Indian voters in a long queue outside a polling booth, seen from far, morning light, no faces"
+     ]
+    },
+    {
+     "mood": "cta",
+     "say": "अब, आपकी बारी। आपके हिसाब से, सीटें किस आधार पर बँटनी चाहिए? आबादी पर, या राज्यों के बीच बराबर संतुलन पर? कमेंट में ज़रूर बताओ। वीडियो पसंद आई, तो लाइक करो, चैनल को सब्सक्राइब करो, और बेल आइकन दबाओ।",
+     "broll": [
+      "ai:rows of empty green parliament benches with glowing desk microphones, symbolic, warm light, cinematic",
+      "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people"
+     ]
+    }
+   ]
+  }
+ ]
+}

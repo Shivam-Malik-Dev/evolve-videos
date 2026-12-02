@@ -1,0 +1,123 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "doc_bg.mp3",
+ "music_volume": 0.8,
+ "seed": 21,
+ "avoid_tags": [
+  "cartoon",
+  "halloween",
+  "anime",
+  "zombie",
+  "blood",
+  "beach",
+  "synthwave",
+  "retro",
+  "neon",
+  "robot",
+  "christmas",
+  "wedding",
+  "woman",
+  "girl",
+  "man",
+  "face",
+  "portrait",
+  "model",
+  "selfie",
+  "smartphone",
+  "phone",
+  "europe",
+  "church",
+  "flag"
+ ],
+ "hook_text": "परिसीमन बिल\n*लोकसभा में पास*",
+ "cover": {
+  "kind": "story",
+  "position": "start",
+  "bg": "ai:grand circular Indian Parliament building in New Delhi at dusk, dramatic orange and deep blue sky, glowing lights, low angle cinematic wide shot, no people",
+  "line1": "परिसीमन बिल",
+  "line2": "लोकसभा में पास!",
+  "tag": "अब राज्यसभा"
+ },
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "अप्रैल में जो बिल, लोकसभा में गिर गया था... वही बिल, अब पास हो गया है!",
+   "broll": [
+    "ai:grand Indian Parliament building in New Delhi at dusk, dramatic sky, glowing lights, cinematic wide shot, no people",
+    "ai:crowded Indian parliament chamber with green benches during a heated debate, wide angle from gallery, warm light, members seen from far behind, no faces"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "एक दिसंबर को, परिसीमन से जुड़ा संविधान संशोधन, लोकसभा में पास हुआ। रिपोर्टों के मुताबिक़, तीन सौ तिरसठ वोट पक्ष में, और एक सौ छियासठ विरोध में।",
+   "viz": {
+    "type": "bigtext",
+    "text": "363 बनाम 166",
+    "sub": "लोकसभा • 1 दिसंबर 2026 • दो-तिहाई बहुमत"
+   }
+  },
+  {
+   "mood": "tense",
+   "say": "प्रस्ताव है, हर राज्य की लोकसभा सीटें, पचास प्रतिशत बढ़ें। उत्तर प्रदेश, अस्सी से एक सौ बीस। तमिलनाडु, उनतालीस से उनसठ।",
+   "viz": {
+    "type": "india_map",
+    "title": "हर राज्य +50% सीटें",
+    "values": {
+     "Uttar Pradesh": 120,
+     "Maharashtra": 72,
+     "West Bengal": 63,
+     "Bihar": 60,
+     "Tamil Nadu": 59,
+     "Madhya Pradesh": 44,
+     "Karnataka": 42,
+     "Gujarat": 39,
+     "Andhra Pradesh": 38,
+     "Rajasthan": 38,
+     "Odisha": 32,
+     "Kerala": 30,
+     "Telangana": 26,
+     "Assam": 21,
+     "Jharkhand": 21,
+     "Punjab": 20,
+     "Chhattisgarh": 17,
+     "Haryana": 15,
+     "Delhi": 11,
+     "Jammu and Kashmir": 8,
+     "Uttarakhand": 8,
+     "Himachal Pradesh": 6
+    },
+    "labels": [
+     "Uttar Pradesh",
+     "Tamil Nadu",
+     "Kerala",
+     "Bihar"
+    ],
+    "note": "अनुमान: PRS लेजिस्लेटिव रिसर्च"
+   }
+  },
+  {
+   "mood": "shock",
+   "say": "लेकिन असली बहस... राज्यों का हिस्सा, दो हज़ार इक्यावन तक फ़्रीज़! समर्थक कहते हैं, किसी का हक़ नहीं घटेगा। विरोधी कहते हैं, सांसद ज़्यादा, पर बराबरी नहीं।",
+   "viz": {
+    "type": "bigtext",
+    "text": "2051 तक\nफ़्रीज़",
+    "sub": "हर राज्य का हिस्सा 1971 की जनगणना जैसा"
+   }
+  },
+  {
+   "mood": "tense",
+   "say": "और आज, दो दिसंबर को, ये बिल राज्यसभा में है।",
+   "broll": [
+    "ai:semicircular upper house chamber of Indian parliament with red seats, empty, dramatic light, cinematic wide shot"
+   ]
+  },
+  {
+   "mood": "cta",
+   "say": "पूरी कहानी, आज शाम छह बजे, हमारे चैनल पर। सब्सक्राइब कर लो, ताकि छूटे नहीं!",
+   "broll": [
+    "ai:grand Indian Parliament building in New Delhi at night with warm lights, cinematic wide shot, no people"
+   ]
+  }
+ ]
+}
