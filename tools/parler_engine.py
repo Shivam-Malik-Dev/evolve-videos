@@ -40,6 +40,16 @@ def _load():
 
 def say(text, mood, speaker, out_wav, seed=42):
     """Synthesize one sentence → 24 kHz mono wav (silence-trimmed). Returns word timings [(start, end, word)]."""
+    key = f"{speaker}|{mood}|{seed}|{text}"
+    side = out_wav + ".key"
+    cached = os.path.exists(out_wav) and os.path.exists(side) and open(side, encoding="utf-8").read() == key
+    if not cached:
+        _gen(text, mood, speaker, out_wav, seed)
+        open(side, "w", encoding="utf-8").write(key)
+    return _timings(text, out_wav)
+
+
+def _gen(text, mood, speaker, out_wav, seed):
     m = _load(); torch = m["torch"]
     desc = f"{speaker} {MOOD_DESC.get(mood, MOOD_DESC['neutral'])} {CLEAR}"
     d = m["dtok"](desc, return_tensors="pt"); p = m["ptok"](text, return_tensors="pt")
@@ -52,6 +62,9 @@ def say(text, mood, speaker, out_wav, seed=42):
                     "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.03,"
                     "areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.06,areverse",
                     "-ar", "24000", "-ac", "1", out_wav], input=a.tobytes(), check=True)
+
+
+def _timings(text, out_wav):
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_wav]).decode())
     # Parler gives no word timestamps: spread words over the sentence by spoken length (chars), small pause after commas
     words = [w for w in re.split(r"\s+", text.strip()) if w]

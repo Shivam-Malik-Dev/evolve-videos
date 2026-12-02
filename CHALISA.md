@@ -9,12 +9,13 @@ illustrations by id. Never copy other channels' hooks, captions, art or wording 
 - दिन 2: चौपाई 1–2 ✅ (2026-11-29)
 - दिन 3: चौपाई 3–4 ✅ (2026-11-30)
 - दिन 4: चौपाई 5–6 ✅ (2026-12-01)
+- दिन 5: चौपाई 7–8 ✅ (2026-12-02)
 - दिन 2: चौपाई 1–2 · दिन 3: 3–4 · दिन 4: 5–6 · … · दिन N: चौपाई (2N−3)–(2N−2) · दिन 21: चौपाई 39–40
 - दिन 22: closing doha + series wrap-up ("कल से नई series: श्रीमद्भगवद्गीता")
 After दिन 22 → the very next morning start the Gita series automatically (owner approved) — follow GITA.md.
 
 ## Progress (update after each post)
-last_day_posted: 4   (दिन 4 scheduled 2026-12-01 07:00 IST)
+last_day_posted: 5   (दिन 5 scheduled 2026-12-02 07:00 IST)
 first_automatic_date: 2026-11-29   — if today (IST) is before this date, make nothing: just message the owner "दिन 1 already scheduled" and stop.
 
 ## Voice engine (owner-approved 2026-11-27): Indic Parler-TTS, speaker Aman
