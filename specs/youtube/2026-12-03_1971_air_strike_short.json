@@ -1,0 +1,121 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "doc_bg.mp3",
+ "music_volume": 0.8,
+ "seed": 13,
+ "avoid_tags": [
+  "cartoon",
+  "halloween",
+  "anime",
+  "zombie",
+  "blood",
+  "beach",
+  "synthwave",
+  "retro",
+  "neon",
+  "robot",
+  "christmas",
+  "wedding",
+  "woman",
+  "girl",
+  "man",
+  "face",
+  "portrait",
+  "model",
+  "selfie",
+  "smartphone",
+  "phone",
+  "europe",
+  "church",
+  "flag"
+ ],
+ "hook_text": "3 दिसंबर 1971\n*उल्टा पड़ा दाँव*",
+ "cover": {
+  "kind": "story",
+  "position": "start",
+  "bg": "ai:vintage 1970s military fighter jets in silhouette flying low over a desert airbase at sunset, orange sky, dust, dramatic cinematic wide shot, no markings, no flags, no people",
+  "line1": "3 दिसंबर 1971",
+  "line2": "उल्टा पड़ा दाँव",
+  "tag": "सच्ची कहानी"
+ },
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "पचपन साल पहले, आज की शाम... पाकिस्तान ने एक ऐसा दाँव खेला, जो उल्टा पड़ गया!",
+   "broll": [
+    "ai:vintage 1970s fighter jets in silhouette streaking across an orange sunset sky over north Indian plains, dramatic, cinematic, no markings, no flags",
+    "ai:old military airbase in north India at dusk, air raid siren tower, long shadows, tense mood, cinematic wide shot, no people"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "तीन दिसंबर, उन्नीस सौ इकहत्तर। शाम पौने छह बजे, पाकिस्तानी विमानों ने, भारत के ग्यारह एयरफ़ील्ड पर, एक साथ हमला किया।",
+   "viz": {
+    "type": "india_map",
+    "title": "3 दिसंबर 1971 • शाम 5:45",
+    "colors": {
+     "Punjab": "#e03c31",
+     "Rajasthan": "#e03c31",
+     "Jammu & Kashmir": "#e03c31",
+     "Haryana": "#e03c31",
+     "Uttar Pradesh": "#e03c31",
+     "Gujarat": "#e03c31"
+    },
+    "labels": [
+     "Punjab",
+     "Rajasthan",
+     "Jammu & Kashmir",
+     "Gujarat"
+    ],
+    "label_names": {
+     "Punjab": "अमृतसर • पठानकोट",
+     "Rajasthan": "जोधपुर • उत्तरलाई",
+     "Jammu & Kashmir": "श्रीनगर",
+     "Gujarat": "भुज"
+    },
+    "note": "11 एयरफ़ील्ड पर एक साथ हमला"
+   }
+  },
+  {
+   "mood": "tense",
+   "say": "प्लान था, इज़राइल की नकल। जैसे सड़सठ में, इज़राइल ने दुश्मन के विमान, ज़मीन पर ही तबाह किए थे।",
+   "broll": [
+    "ai:thick black smoke columns rising from a desert airfield in the distance at dusk, historical 1967 war scene, cinematic wide shot, no people, no flags",
+    "ai:military strategy table in a dim 1970s war room with paper maps, pins and a desk lamp, cinematic, no faces"
+   ]
+  },
+  {
+   "mood": "shock",
+   "say": "लेकिन असली बात... भारतीय वायुसेना तैयार थी! नुक़सान बहुत कम हुआ। अमृतसर का रनवे, उसी रात ठीक हो गया!",
+   "broll": [
+    "ai:old yellow road roller and trucks repairing a damaged airfield runway at night under bright floodlights, dust, 1970s India, cinematic, no faces",
+    "ai:vintage jet fighter parked inside a concrete blast pen at a military airbase at night, floodlights, 1970s, cinematic, no markings"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "उसी रात, भारत ने जवाब दिया।",
+   "broll": [
+    "ai:vintage 1970s jet fighters taking off from a runway at night with afterburner glow, dramatic, cinematic, no markings, no flags"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "और सिर्फ़ तेरह दिन बाद, ढाका में, क़रीब तिरानवे हज़ार पाकिस्तानी सैनिकों ने, हथियार डाल दिए।",
+   "viz": {
+    "type": "bigtext",
+    "text": "13 दिन\n~93,000 सैनिक",
+    "sub": "16 दिसंबर 1971 • ढाका में आत्मसमर्पण"
+   }
+  },
+  {
+   "mood": "cta",
+   "say": "और दुनिया को मिला, एक नया देश, बांग्लादेश। कमेंट में लिखो, जय हिंद। और ऐसी सच्ची कहानियों के लिए, सब्सक्राइब करो!",
+   "broll": [
+    "ai:sunrise over a wide river delta in Bengal with fishing boats, golden light, peaceful new dawn, cinematic wide shot, no people",
+    "ai:many small clay oil lamps glowing at a war memorial at night in India, respectful, calm, cinematic, no people, no text"
+   ]
+  }
+ ]
+}
