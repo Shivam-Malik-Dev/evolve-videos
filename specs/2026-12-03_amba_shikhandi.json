@@ -1,0 +1,108 @@
+{
+ "engine": "parler",
+ "speaker": "Aman",
+ "music": "devotional_bg.mp3",
+ "bells": false,
+ "seed": 31,
+ "hook_text": "भीष्म को मारने\nलिया *दूसरा जन्म*?",
+ "cover": {
+  "kind": "story",
+  "bg": "ai:dark silhouette of an ancient Indian princess wearing a long flowing saree with a veil over her head, standing before a huge roaring sacred fire at night, seen from behind, embers flying, dramatic orange firelight, epic, vertical portrait",
+  "line1": "अंबा का बदला",
+  "line2": "भीष्म भी हार गए!",
+  "tag": "महाभारत की अनसुनी कहानी"
+ },
+ "blocks": [
+  {
+   "mood": "hook",
+   "say": "एक राजकुमारी ने, अजेय भीष्म को गिराने के लिए... दूसरा जन्म लिया। कौन थी वो?",
+   "broll": [
+    "ai:fierce ancient Indian princess standing before a huge sacred fire at night, embers flying, red and gold silk, dramatic firelight, traditional Indian epic painting style",
+    "ai:old mighty Indian warrior with long white beard and golden armour standing on a war chariot, battlefield dust, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "neutral",
+   "say": "काशी की राजकुमारी अंबा, राजा शाल्व से प्रेम करती थी।",
+   "broll": [
+    "ai:ancient city of Kashi with temples and stone ghats on the Ganga river at sunrise, golden light, wide shot, traditional Indian painting style",
+    "ai:young ancient Indian princess in a palace garden holding a flower garland, soft morning light, traditional Indian miniature painting style"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "पर स्वयंवर में भीष्म आए, और अंबा को, उसकी दो बहनों के साथ, अपने भाई के लिए उठा ले गए।",
+   "broll": [
+    "ai:grand ancient Indian swayamvar hall full of kings on thrones, garlands and oil lamps, wide shot, traditional Indian epic painting style",
+    "id:9252303",
+    "ai:golden royal chariot with white horses racing on a dusty road away from an ancient Indian palace, seen from far behind, dust clouds, sunset, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "shock",
+   "say": "लेकिन असली कहानी अब है। भीष्म ने अंबा को, शाल्व के पास भेजा। पर शाल्व बोला, जिसे भीष्म जीत ले गए, उसे मैं नहीं अपनाऊँगा!",
+   "broll": [
+    "ai:ancient Indian king with golden crown sitting on a throne looking away with a cold proud face, dark palace hall, oil lamps, traditional Indian epic painting style",
+    "ai:ancient Indian princess standing alone outside huge closed palace gates at dusk, seen from behind, long shadow, sorrowful",
+    "ai:ancient Indian princess weeping alone in a dark palace corridor, single oil lamp, sad mood, traditional Indian painting style"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "अंबा के साथ अन्याय हुआ, तो कमेंट में लिखो, न्याय।",
+   "broll": [
+    "ai:old brass scales of justice beside a glowing clay diya on a dark stone floor of an ancient temple, close-up, warm light"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "अंबा ने भीष्म से कहा, अब आप मुझसे विवाह करो। पर भीष्म, आजीवन ब्रह्मचर्य की प्रतिज्ञा ले चुके थे।",
+   "broll": [
+    "ai:ancient Indian princess with folded hands pleading before an old white-bearded warrior in golden armour in a palace hall, traditional Indian epic painting style",
+    "ai:old white-bearded Indian warrior in golden armour turning away with closed eyes, firm and calm, oil lamps behind, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "shock",
+   "say": "तब अंबा ने, शिव की कठोर तपस्या की। वरदान मिला, अगले जन्म में, तुम ही भीष्म की मृत्यु का कारण बनोगी!",
+   "broll": [
+    "ai:ancient Indian woman ascetic meditating alone in the snowy Himalayas, eyes closed, wind and snow, divine light, traditional Indian painting style",
+    "ai:ancient black stone Shiva lingam decorated with flowers and a glowing diya inside a Himalayan cave temple, snow outside, divine light, traditional Indian style",
+    "ai:huge blazing sacred fire at night in a dark forest, sparks rising to the sky, dramatic, cinematic"
+   ]
+  },
+  {
+   "mood": "tense",
+   "say": "अगले जन्म में, वो राजा द्रुपद के घर, शिखंडी बनकर आई। कुरुक्षेत्र के दसवें दिन, शिखंडी, भीष्म के सामने खड़ा था।",
+   "broll": [
+    "ai:ancient Indian royal palace of Panchala at dusk with oil lamps and flags, wide shot, traditional Indian epic painting style",
+    "ai:vast Kurukshetra battlefield with thousands of chariots, elephants and flags under a red sky, dust, wide shot, traditional Indian epic painting style",
+    "ai:young ancient Indian warrior with bow standing on a war chariot facing an old white-bearded warrior on another chariot across a dusty battlefield, red sky, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "sad",
+   "say": "भीष्म जानते थे, ये अंबा है। उन्होंने धनुष नीचे रख दिया। और शिखंडी के पीछे से, अर्जुन के बाणों ने, भीष्म को गिरा दिया।",
+   "broll": [
+    "ai:old white-bearded Indian warrior in golden armour lowering his bow on a war chariot, eyes closed, calm, dusty battlefield, traditional Indian epic painting style",
+    "id:9252305",
+    "ai:old white-bearded warrior lying on a bed of many arrows on a battlefield at sunset, peaceful face, golden light, traditional Indian epic painting style"
+   ]
+  },
+  {
+   "mood": "warm",
+   "say": "किसी का अपमान, छोटा मत समझना। एक टूटा दिल, जन्मों तक याद रखता है।",
+   "broll": [
+    "ai:single glowing clay diya burning in the dark beside a wilting flower garland on an ancient stone floor, close-up, warm emotional light"
+   ]
+  },
+  {
+   "mood": "cta",
+   "say": "ये कहानी उसे भेजो, जिसे महाभारत पसंद है। और फ़ॉलो कर लो, कल की कहानी, और भी अनसुनी है।",
+   "broll": [
+    "id:9252299",
+    "ai:Kurukshetra battlefield at golden sunset with a lone war chariot and fluttering flag, seen from afar, peaceful after the war, traditional Indian epic painting style"
+   ]
+  }
+ ]
+}
